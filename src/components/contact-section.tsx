@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
+import { ViberIcon, WhatsAppIcon } from "@/components/brand-icons"
 import { siteConfig } from "@/lib/site-config"
 import { ReviewCardDialog } from "@/components/review-card-dialog"
 import reviewQr from "@/assets/images/review-qr.webp"
@@ -71,29 +72,24 @@ export function ContactSection() {
               </CardContent>
             </Card>
 
-            <Card className="border-0 bg-white/5 ring-1 ring-white/10">
-              <CardContent className="flex items-center gap-4">
-                <div className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange">
-                  <MessageCircle className="size-5" />
-                </div>
-                <div>
-                  <p className="text-sm text-brand-silver">Viber &amp; WhatsApp</p>
-                  <div className="flex gap-4 text-lg font-semibold text-white">
-                    <a href={siteConfig.viberUrl} className="hover:text-brand-orange">
-                      Viber
-                    </a>
-                    <a
-                      href={siteConfig.whatsappUrl}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="hover:text-brand-orange"
-                    >
-                      WhatsApp
-                    </a>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
+            <div className="grid grid-cols-2 gap-4">
+              <Button
+                render={<a href={siteConfig.viberUrl} />}
+                size="lg"
+                className="h-12 bg-[#7360F2] text-white hover:bg-[#7360F2]/90"
+              >
+                <ViberIcon className="size-5" />
+                Viber
+              </Button>
+              <Button
+                render={<a href={siteConfig.whatsappUrl} target="_blank" rel="noreferrer noopener" />}
+                size="lg"
+                className="h-12 bg-[#25D366] text-white hover:bg-[#25D366]/90"
+              >
+                <WhatsAppIcon className="size-5" />
+                WhatsApp
+              </Button>
+            </div>
 
             <Card className="border-0 bg-white/5 ring-1 ring-white/10">
               <CardContent className="flex items-start gap-4">

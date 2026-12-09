@@ -10,6 +10,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog"
 import { BusinessCard, CARD_WIDTH, CARD_HEIGHT } from "@/components/business-card"
+import { ScaledCard } from "@/components/scaled-card"
 import { siteConfig } from "@/lib/site-config"
 
 const PDF_WIDTH_IN = 3.5
@@ -118,17 +119,9 @@ export function BusinessCardDialog({ fullWidth = false }: { fullWidth?: boolean 
           </DialogDescription>
         </DialogHeader>
 
-        <div className="flex justify-center py-2">
-          <div
-            style={{
-              boxShadow: "0 10px 30px -10px rgba(14,27,56,0.4)",
-              borderRadius: 10,
-              overflow: "hidden",
-            }}
-          >
-            <BusinessCard ref={cardRef} />
-          </div>
-        </div>
+        <ScaledCard width={CARD_WIDTH} height={CARD_HEIGHT}>
+          <BusinessCard ref={cardRef} />
+        </ScaledCard>
 
         <div className="flex flex-col gap-2 sm:flex-row">
           <Button

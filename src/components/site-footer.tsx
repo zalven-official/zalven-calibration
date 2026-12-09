@@ -1,4 +1,5 @@
 import { Phone, Smartphone, MessageCircle } from "lucide-react"
+import { ViberIcon, WhatsAppIcon } from "@/components/brand-icons"
 import { siteConfig } from "@/lib/site-config"
 import logo from "@/assets/images/logo.webp"
 
@@ -57,6 +58,22 @@ export function SiteFooter() {
               className="flex items-center gap-1.5 text-sm text-brand-silver hover:text-brand-orange"
             >
               <MessageCircle className="size-4" />
+            </a>
+            <a
+              href={siteConfig.viberUrl}
+              className="flex items-center gap-1.5 text-sm text-brand-silver hover:text-brand-orange"
+            >
+              <ViberIcon className="size-4" />
+              Viber
+            </a>
+            <a
+              href={siteConfig.whatsappUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="flex items-center gap-1.5 text-sm text-brand-silver hover:text-brand-orange"
+            >
+              <WhatsAppIcon className="size-4" />
+              WhatsApp
             </a>
           </div>
         </div>

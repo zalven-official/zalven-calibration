@@ -10,6 +10,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog"
 import { ReviewCard, CARD_WIDTH, CARD_HEIGHT } from "@/components/review-card"
+import { ScaledCard } from "@/components/scaled-card"
 import { siteConfig } from "@/lib/site-config"
 
 const PDF_WIDTH_IN = 5
@@ -107,20 +108,9 @@ export function ReviewCardDialog() {
           </DialogDescription>
         </DialogHeader>
 
-        <div className="flex justify-center py-2">
-          <div
-            style={{
-              boxShadow: "0 10px 30px -10px rgba(14,27,56,0.4)",
-              borderRadius: 10,
-              overflow: "hidden",
-              transform: "scale(0.6)",
-              transformOrigin: "top center",
-              marginBottom: -270,
-            }}
-          >
-            <ReviewCard ref={cardRef} />
-          </div>
-        </div>
+        <ScaledCard width={CARD_WIDTH} height={CARD_HEIGHT} maxScale={0.6}>
+          <ReviewCard ref={cardRef} />
+        </ScaledCard>
 
         <div className="flex flex-col gap-2 sm:flex-row">
           <Button

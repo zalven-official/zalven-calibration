@@ -1,5 +1,6 @@
 import { Gauge, Phone, MessageCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ViberIcon, WhatsAppIcon } from "@/components/brand-icons"
 import { siteConfig } from "@/lib/site-config"
 import heroImage from "@/assets/images/pump-injectors-02.webp"
 
@@ -51,6 +52,24 @@ export function HeroSection() {
           >
             <MessageCircle className="size-4" />
             Mobile {siteConfig.mobile.label}
+          </Button>
+          <Button
+            render={<a href={siteConfig.viberUrl} />}
+            size="lg"
+            variant="outline"
+            className="border-brand-silver/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
+          >
+            <ViberIcon className="size-4" />
+            Viber
+          </Button>
+          <Button
+            render={<a href={siteConfig.whatsappUrl} target="_blank" rel="noreferrer noopener" />}
+            size="lg"
+            variant="outline"
+            className="border-brand-silver/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
+          >
+            <WhatsAppIcon className="size-4" />
+            WhatsApp
           </Button>
         </div>
       </div>
