@@ -72,6 +72,30 @@ export function ContactSection() {
             </Card>
 
             <Card className="border-0 bg-white/5 ring-1 ring-white/10">
+              <CardContent className="flex items-center gap-4">
+                <div className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange">
+                  <MessageCircle className="size-5" />
+                </div>
+                <div>
+                  <p className="text-sm text-brand-silver">Viber &amp; WhatsApp</p>
+                  <div className="flex gap-4 text-lg font-semibold text-white">
+                    <a href={siteConfig.viberUrl} className="hover:text-brand-orange">
+                      Viber
+                    </a>
+                    <a
+                      href={siteConfig.whatsappUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="hover:text-brand-orange"
+                    >
+                      WhatsApp
+                    </a>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 bg-white/5 ring-1 ring-white/10">
               <CardContent className="flex items-start gap-4">
                 <div className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-brand-orange/15 text-brand-orange">
                   <MapPin className="size-5" />

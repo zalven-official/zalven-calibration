@@ -5,7 +5,9 @@ export const siteConfig = {
   domain: "zalven-calibration.com",
   url: "https://zalven-calibration.com",
   phone: { label: "7976 5180", href: "tel:79765180" },
-  mobile: { label: "0976 263 8732", href: "tel:+639762638732" },
+  mobile: { label: "0969 404 6450", href: "tel:+639694046450" },
+  viberUrl: "viber://chat?number=%2B639694046450",
+  whatsappUrl: "https://wa.me/639694046450",
   address: {
     street: "967 Captain Samano St, Camarin Rd",
     barangay: "Camarin",

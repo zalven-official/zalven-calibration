@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: "How can I contact Zalven Calibration?",
-    answer: `Call ${siteConfig.phone.label}, call or text ${siteConfig.mobile.label}, or message us on Facebook.`,
+    answer: `Call ${siteConfig.phone.label}, call, text, Viber, or WhatsApp ${siteConfig.mobile.label}, or message us on Facebook.`,
   },
 ]
 
